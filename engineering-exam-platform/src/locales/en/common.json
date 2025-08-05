@@ -1,0 +1,195 @@
+{
+  "nav": {
+    "home": "Home",
+    "exam": "Take Exam",
+    "results": "Results",
+    "resources": "Resources",
+    "profile": "Profile",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "common": {
+    "language": "Language",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "loading": "Loading...",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "edit": "Edit",
+    "delete": "Delete",
+    "next": "Next",
+    "previous": "Previous",
+    "start": "Start",
+    "finish": "Finish",
+    "retry": "Retry",
+    "continue": "Continue",
+    "back": "Back",
+    "close": "Close"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "loginTitle": "Welcome Back",
+    "loginSubtitle": "Sign in to your account to continue your learning journey",
+    "registerTitle": "Create Account",
+    "registerSubtitle": "Join thousands of students preparing for engineering equivalency exams",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signInWith": "Sign in with",
+    "orContinueWith": "Or continue with",
+    "loginSuccess": "Login successful!",
+    "registerSuccess": "Account created successfully!",
+    "loginError": "Invalid email or password",
+    "registerError": "Failed to create account"
+  },
+  "home": {
+    "title": "Engineering Equivalency Exam Platform",
+    "subtitle": "Prepare for your engineering equivalency exams with AI-powered analysis and personalized recommendations",
+    "features": {
+      "comprehensive": {
+        "title": "Comprehensive Exams",
+        "description": "Take full diagnostic exams covering all engineering subjects"
+      },
+      "aiAnalysis": {
+        "title": "AI-Powered Analysis",
+        "description": "Get detailed insights into your strengths and weaknesses"
+      },
+      "personalized": {
+        "title": "Personalized Learning",
+        "description": "Receive customized study recommendations based on your performance"
+      },
+      "bilingual": {
+        "title": "Bilingual Support",
+        "description": "Available in both Arabic and English languages"
+      }
+    },
+    "cta": {
+      "title": "Ready to Start Your Journey?",
+      "subtitle": "Take your first diagnostic exam and discover your learning path",
+      "button": "Start Exam Now"
+    },
+    "stats": {
+      "students": "Students Enrolled",
+      "exams": "Exams Completed",
+      "subjects": "Subjects Covered",
+      "accuracy": "AI Accuracy Rate"
+    }
+  },
+  "exam": {
+    "title": "Engineering Equivalency Exam",
+    "instructions": "Instructions",
+    "instructionsList": [
+      "This exam covers multiple engineering subjects",
+      "You have 180 minutes to complete all questions",
+      "Each question has one correct answer",
+      "You can navigate between questions freely",
+      "Your progress is automatically saved"
+    ],
+    "timeRemaining": "Time Remaining",
+    "question": "Question",
+    "of": "of",
+    "subjects": {
+      "mathematics": "Mathematics",
+      "physics": "Physics",
+      "chemistry": "Chemistry",
+      "engineering_mechanics": "Engineering Mechanics",
+      "thermodynamics": "Thermodynamics",
+      "electrical": "Electrical Engineering",
+      "materials": "Materials Science",
+      "programming": "Programming"
+    },
+    "startExam": "Start Exam",
+    "submitExam": "Submit Exam",
+    "confirmSubmit": "Are you sure you want to submit your exam?",
+    "examSubmitted": "Exam submitted successfully!",
+    "examProgress": "Exam Progress",
+    "answered": "Answered",
+    "unanswered": "Unanswered",
+    "flagged": "Flagged",
+    "review": "Review"
+  },
+  "results": {
+    "title": "Your Exam Results",
+    "overallScore": "Overall Score",
+    "subjectBreakdown": "Subject Breakdown",
+    "strengths": "Your Strengths",
+    "weaknesses": "Areas for Improvement",
+    "recommendations": "Recommended Study Materials",
+    "retakeWeak": "Retake Weak Areas",
+    "downloadReport": "Download Report",
+    "shareResults": "Share Results",
+    "percentCorrect": "Correct",
+    "totalQuestions": "Total Questions",
+    "timeTaken": "Time Taken",
+    "completedOn": "Completed On",
+    "performance": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "average": "Average",
+      "needsImprovement": "Needs Improvement"
+    }
+  },
+  "resources": {
+    "title": "Study Resources",
+    "searchPlaceholder": "Search resources...",
+    "filterBySubject": "Filter by Subject",
+    "allSubjects": "All Subjects",
+    "resourceTypes": {
+      "video": "Video",
+      "article": "Article",
+      "document": "Document",
+      "quiz": "Quiz",
+      "book": "Book"
+    },
+    "difficulty": {
+      "beginner": "Beginner",
+      "intermediate": "Intermediate",
+      "advanced": "Advanced"
+    },
+    "viewResource": "View Resource",
+    "addToFavorites": "Add to Favorites",
+    "recommended": "Recommended for You",
+    "popular": "Popular Resources",
+    "recent": "Recently Added"
+  },
+  "profile": {
+    "title": "Profile",
+    "examHistory": "Exam History",
+    "personalInfo": "Personal Information",
+    "settings": "Settings",
+    "statistics": "Statistics",
+    "achievements": "Achievements",
+    "preferences": "Preferences",
+    "editProfile": "Edit Profile",
+    "changePassword": "Change Password",
+    "examsTaken": "Exams Taken",
+    "averageScore": "Average Score",
+    "studyTime": "Total Study Time",
+    "strongestSubject": "Strongest Subject",
+    "weakestSubject": "Weakest Subject",
+    "lastExam": "Last Exam",
+    "noExamsYet": "No exams taken yet",
+    "takeFirstExam": "Take your first exam to see your progress"
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "unauthorized": "You are not authorized to access this resource.",
+    "notFound": "The requested resource was not found.",
+    "validation": "Please check your input and try again."
+  },
+  "success": {
+    "saved": "Changes saved successfully!",
+    "deleted": "Item deleted successfully!",
+    "updated": "Updated successfully!"
+  }
+}
