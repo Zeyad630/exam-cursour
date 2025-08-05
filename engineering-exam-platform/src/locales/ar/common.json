@@ -1,0 +1,195 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "exam": "اجراء الامتحان",
+    "results": "النتائج",
+    "resources": "المصادر",
+    "profile": "الملف الشخصي",
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "logout": "تسجيل الخروج"
+  },
+  "common": {
+    "language": "اللغة",
+    "theme": "المظهر",
+    "light": "فاتح",
+    "dark": "داكن",
+    "loading": "جاري التحميل...",
+    "submit": "إرسال",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "next": "التالي",
+    "previous": "السابق",
+    "start": "بدء",
+    "finish": "إنهاء",
+    "retry": "إعادة المحاولة",
+    "continue": "متابعة",
+    "back": "رجوع",
+    "close": "إغلاق"
+  },
+  "auth": {
+    "login": "تسجيل الدخول",
+    "register": "إنشاء حساب",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "loginTitle": "مرحباً بعودتك",
+    "loginSubtitle": "قم بتسجيل الدخول إلى حسابك لمتابعة رحلة التعلم",
+    "registerTitle": "إنشاء حساب",
+    "registerSubtitle": "انضم إلى آلاف الطلاب الذين يستعدون لامتحانات معادلة الهندسة",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "hasAccount": "لديك حساب بالفعل؟",
+    "signInWith": "تسجيل الدخول باستخدام",
+    "orContinueWith": "أو المتابعة باستخدام",
+    "loginSuccess": "تم تسجيل الدخول بنجاح!",
+    "registerSuccess": "تم إنشاء الحساب بنجاح!",
+    "loginError": "البريد الإلكتروني أو كلمة المرور غير صحيحة",
+    "registerError": "فشل في إنشاء الحساب"
+  },
+  "home": {
+    "title": "منصة امتحانات معادلة الهندسة",
+    "subtitle": "استعد لامتحانات معادلة الهندسة مع التحليل المدعوم بالذكاء الاصطناعي والتوصيات الشخصية",
+    "features": {
+      "comprehensive": {
+        "title": "امتحانات شاملة",
+        "description": "اجري امتحانات تشخيصية كاملة تغطي جميع المواد الهندسية"
+      },
+      "aiAnalysis": {
+        "title": "تحليل بالذكاء الاصطناعي",
+        "description": "احصل على رؤى مفصلة حول نقاط قوتك وضعفك"
+      },
+      "personalized": {
+        "title": "تعلم شخصي",
+        "description": "احصل على توصيات دراسية مخصصة بناءً على أدائك"
+      },
+      "bilingual": {
+        "title": "دعم ثنائي اللغة",
+        "description": "متوفر باللغتين العربية والإنجليزية"
+      }
+    },
+    "cta": {
+      "title": "هل أنت مستعد لبدء رحلتك؟",
+      "subtitle": "اجري أول امتحان تشخيصي واكتشف مسار التعلم الخاص بك",
+      "button": "ابدأ الامتحان الآن"
+    },
+    "stats": {
+      "students": "الطلاب المسجلين",
+      "exams": "الامتحانات المكتملة",
+      "subjects": "المواد المغطاة",
+      "accuracy": "معدل دقة الذكاء الاصطناعي"
+    }
+  },
+  "exam": {
+    "title": "امتحان معادلة الهندسة",
+    "instructions": "التعليمات",
+    "instructionsList": [
+      "يغطي هذا الامتحان عدة مواد هندسية",
+      "لديك 180 دقيقة لإكمال جميع الأسئلة",
+      "كل سؤال له إجابة واحدة صحيحة",
+      "يمكنك التنقل بين الأسئلة بحرية",
+      "يتم حفظ تقدمك تلقائياً"
+    ],
+    "timeRemaining": "الوقت المتبقي",
+    "question": "السؤال",
+    "of": "من",
+    "subjects": {
+      "mathematics": "الرياضيات",
+      "physics": "الفيزياء",
+      "chemistry": "الكيمياء",
+      "engineering_mechanics": "ميكانيكا الهندسة",
+      "thermodynamics": "الديناميكا الحرارية",
+      "electrical": "الهندسة الكهربائية",
+      "materials": "علوم المواد",
+      "programming": "البرمجة"
+    },
+    "startExam": "بدء الامتحان",
+    "submitExam": "تسليم الامتحان",
+    "confirmSubmit": "هل أنت متأكد من أنك تريد تسليم امتحانك؟",
+    "examSubmitted": "تم تسليم الامتحان بنجاح!",
+    "examProgress": "تقدم الامتحان",
+    "answered": "مجاب",
+    "unanswered": "غير مجاب",
+    "flagged": "مؤشر",
+    "review": "مراجعة"
+  },
+  "results": {
+    "title": "نتائج امتحانك",
+    "overallScore": "النتيجة الإجمالية",
+    "subjectBreakdown": "تفصيل المواد",
+    "strengths": "نقاط قوتك",
+    "weaknesses": "المجالات التي تحتاج تحسين",
+    "recommendations": "المواد الدراسية الموصى بها",
+    "retakeWeak": "إعادة المجالات الضعيفة",
+    "downloadReport": "تحميل التقرير",
+    "shareResults": "مشاركة النتائج",
+    "percentCorrect": "صحيح",
+    "totalQuestions": "إجمالي الأسئلة",
+    "timeTaken": "الوقت المستغرق",
+    "completedOn": "اكتمل في",
+    "performance": {
+      "excellent": "ممتاز",
+      "good": "جيد",
+      "average": "متوسط",
+      "needsImprovement": "يحتاج تحسين"
+    }
+  },
+  "resources": {
+    "title": "المصادر الدراسية",
+    "searchPlaceholder": "البحث في المصادر...",
+    "filterBySubject": "فلترة حسب المادة",
+    "allSubjects": "جميع المواد",
+    "resourceTypes": {
+      "video": "فيديو",
+      "article": "مقال",
+      "document": "وثيقة",
+      "quiz": "اختبار",
+      "book": "كتاب"
+    },
+    "difficulty": {
+      "beginner": "مبتدئ",
+      "intermediate": "متوسط",
+      "advanced": "متقدم"
+    },
+    "viewResource": "عرض المصدر",
+    "addToFavorites": "إضافة للمفضلة",
+    "recommended": "موصى لك",
+    "popular": "المصادر الشائعة",
+    "recent": "المضاف حديثاً"
+  },
+  "profile": {
+    "title": "الملف الشخصي",
+    "examHistory": "تاريخ الامتحانات",
+    "personalInfo": "المعلومات الشخصية",
+    "settings": "الإعدادات",
+    "statistics": "الإحصائيات",
+    "achievements": "الإنجازات",
+    "preferences": "التفضيلات",
+    "editProfile": "تعديل الملف الشخصي",
+    "changePassword": "تغيير كلمة المرور",
+    "examsTaken": "الامتحانات المأخوذة",
+    "averageScore": "متوسط النتيجة",
+    "studyTime": "إجمالي وقت الدراسة",
+    "strongestSubject": "أقوى مادة",
+    "weakestSubject": "أضعف مادة",
+    "lastExam": "آخر امتحان",
+    "noExamsYet": "لم يتم أخذ أي امتحانات بعد",
+    "takeFirstExam": "اجري امتحانك الأول لرؤية تقدمك"
+  },
+  "errors": {
+    "generic": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "network": "خطأ في الشبكة. يرجى التحقق من اتصالك.",
+    "unauthorized": "غير مخول لك الوصول إلى هذا المصدر.",
+    "notFound": "المصدر المطلوب غير موجود.",
+    "validation": "يرجى التحقق من المدخلات والمحاولة مرة أخرى."
+  },
+  "success": {
+    "saved": "تم حفظ التغييرات بنجاح!",
+    "deleted": "تم حذف العنصر بنجاح!",
+    "updated": "تم التحديث بنجاح!"
+  }
+}
